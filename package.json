@@ -1,0 +1,13 @@
+{
+  "name": "snapconvert",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tailwindcss -i ./src/input.css -o ./css/app.css --minify",
+    "dev": "tailwindcss -i ./src/input.css -o ./css/app.css --watch",
+    "start": "python3 -m http.server 3002"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}

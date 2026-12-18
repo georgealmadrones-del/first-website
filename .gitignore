@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Local test artifacts and screenshots
+shots/
+.testfiles/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Vercel
+.vercel
+
+# Packed download (release/snapconvert.zip)
+release/
